@@ -1,0 +1,8 @@
+.env
+*.env
+__pycache__/
+*.pyc
+final_upload/
+*.zip
+log.txt
+agent-trace/
